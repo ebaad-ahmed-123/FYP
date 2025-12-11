@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cheating Detection</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        video {
+            display: block;
+            margin-bottom: 10px;
+        }
+        pre {
+            padding: 10px;
+            background: #eee;
+            width: 500px;
+            height: 200px;
+            overflow-y: auto;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+        #summaryBox {
+            background: #ddd;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Live Camera</h2>
+    <video id="video" autoplay playsinline style="width: 500px; border: 2px solid black;"></video>
+
+    <h3>Detection Output:</h3>
+    <pre id="statusBox"></pre>
+
+    <h3>Summary (20 seconds):</h3>
+    <pre id="summaryBox"></pre>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
